@@ -863,7 +863,7 @@ p { margin: 0 0 1em; }
 }
 .form-card h2 { color: var(--ink); font-size: 2.2rem; }
 .form-grid { display: grid; gap: 1.1rem; }
-.field { display: grid; gap: .35rem; }
+.field { display: grid; gap: .35rem; align-content: start; }
 .field label, .choice legend { font-weight: 700; font-size: .95rem; }
 .field input,
 .field select,
