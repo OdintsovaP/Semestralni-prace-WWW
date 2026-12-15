@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Katalog knih čítárny Bookmark s filtrováním podle žánrů.">
+  <title>Katalog knih | Bookmark – literární kavárna a čítárna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&amp;family=Amatic+SC:wght@700&amp;family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="header">
+    <div class="wrap header__inner">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="" width="50" height="50">
+        <span><span class="logo__name">Bookmark</span><span class="logo__sub">kavárna &amp; čítárna</span></span>
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle">
+      <label class="nav-burger" for="nav-toggle"><span class="nav-burger__icon"></span><span class="visually-hidden">Otevřít menu</span></label>
+      <nav class="nav" aria-label="Hlavní navigace">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Hlavní stránka</a></li>
+          <li><a class="nav__link" href="menu.html">Menu</a></li>
+          <li><a class="nav__link nav__link--active" href="katalog.html" aria-current="page">Katalog</a></li>
+          <li><a class="nav__link" href="kniha-mesice.html">Kniha měsíce</a></li>
+          <li><a class="nav__link" href="rezervace.html">Rezervace</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="lanterns" aria-hidden="true">
+      <span class="lanterns__item"><img src="img/lantern.svg" alt="" width="60" height="60"></span>
+      <span class="lanterns__item"><img src="img/lantern.svg" alt="" width="60" height="60"></span>
+      <span class="lanterns__item"><img src="img/lantern.svg" alt="" width="60" height="60"></span>
+      <span class="lanterns__item"><img src="img/lantern.svg" alt="" width="60" height="60"></span>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head dusk">
+      <div class="wrap">
+        <h1 class="page-head__sign">Katalog</h1>
+        <p>Knihovna v dutém kmeni: vyberte si žánr a podívejte se, co právě stojí na policích. Všechny knihy si můžete přečíst na místě.</p>
+      </div>
+    </section>
+    <div class="path-divider" aria-hidden="true"></div>
+
+    <div class="section">
+      <div class="wrap">
+      <input class="filter__input" type="radio" name="zanr" id="g-all" checked>
+      <input class="filter__input" type="radio" name="zanr" id="g-roman">
+      <input class="filter__input" type="radio" name="zanr" id="g-fantasy">
+      <input class="filter__input" type="radio" name="zanr" id="g-poezie">
+      <input class="filter__input" type="radio" name="zanr" id="g-detektivka">
+      <input class="filter__input" type="radio" name="zanr" id="g-deti">
+        <fieldset class="filter">
+          <legend>Filtrovat podle žánru</legend>
+          <div class="filter__tags">
+            <label class="filter__tag" for="g-all">Vše</label>
+            <label class="filter__tag" for="g-roman">Román</label>
+            <label class="filter__tag" for="g-fantasy">Fantasy</label>
+            <label class="filter__tag" for="g-poezie">Poezie</label>
+            <label class="filter__tag" for="g-detektivka">Detektivka</label>
+            <label class="filter__tag" for="g-deti">Pro děti</label>
+          </div>
+        </fieldset>
+        <h2 class="visually-hidden">Knihy na policích</h2>
+        <ul class="shelves">
+          <li class="book book--fantasy">
+            <div class="book__stand"><div class="cover cover--moss"><b>Hobit</b><span class="cover__orn"></span><i>J. R. R. Tolkien</i></div></div>
+            <h3>Hobit</h3>
+            <p>J. R. R. Tolkien</p>
+            <span class="book__genre">Fantasy</span>
+          </li>
+          <li class="book book--deti">
+            <div class="book__stand"><div class="cover cover--night"><b>Malý princ</b><span class="cover__orn"></span><i>Antoine de Saint-Exupéry</i></div></div>
+            <h3>Malý princ</h3>
+            <p>Antoine de Saint-Exupéry</p>
+            <span class="book__genre">Pro děti</span>
+          </li>
+          <li class="book book--roman">
+            <div class="book__stand"><div class="cover cover--honey"><b>Babička</b><span class="cover__orn"></span><i>Božena Němcová</i></div></div>
+            <h3>Babička</h3>
+            <p>Božena Němcová</p>
+            <span class="book__genre">Román</span>
+          </li>
+          <li class="book book--poezie">
+            <div class="book__stand"><div class="cover cover--plum"><b>Kytice</b><span class="cover__orn"></span><i>Karel Jaromír Erben</i></div></div>
+            <h3>Kytice</h3>
+            <p>Karel Jaromír Erben</p>
+            <span class="book__genre">Poezie</span>
+          </li>
+          <li class="book book--detektivka">
+            <div class="book__stand"><div class="cover cover--red"><b>Vražda v Orient expresu</b><span class="cover__orn"></span><i>Agatha Christie</i></div></div>
+            <h3>Vražda v Orient expresu</h3>
+            <p>Agatha Christie</p>
+            <span class="book__genre">Detektivka</span>
+          </li>
+          <li class="book book--fantasy">
+            <div class="book__stand"><div class="cover cover--teal"><b>Letopisy Narnie</b><span class="cover__orn"></span><i>C. S. Lewis</i></div></div>
+            <h3>Letopisy Narnie</h3>
+            <p>C. S. Lewis</p>
+            <span class="book__genre">Fantasy</span>
+          </li>
+          <li class="book book--roman">
+            <div class="book__stand"><div class="cover cover--bark"><b>Krysař</b><span class="cover__orn"></span><i>Viktor Dyk</i></div></div>
+            <h3>Krysař</h3>
+            <p>Viktor Dyk</p>
+            <span class="book__genre">Román</span>
+          </li>
+          <li class="book book--deti">
+            <div class="book__stand"><div class="cover cover--honey"><b>Medvídek Pú</b><span class="cover__orn"></span><i>A. A. Milne</i></div></div>
+            <h3>Medvídek Pú</h3>
+            <p>A. A. Milne</p>
+            <span class="book__genre">Pro děti</span>
+          </li>
+          <li class="book book--detektivka">
+            <div class="book__stand"><div class="cover cover--night"><b>Pes baskervillský</b><span class="cover__orn"></span><i>Arthur Conan Doyle</i></div></div>
+            <h3>Pes baskervillský</h3>
+            <p>Arthur Conan Doyle</p>
+            <span class="book__genre">Detektivka</span>
+          </li>
+          <li class="book book--poezie">
+            <div class="book__stand"><div class="cover cover--moss"><b>Máj</b><span class="cover__orn"></span><i>Karel Hynek Mácha</i></div></div>
+            <h3>Máj</h3>
+            <p>Karel Hynek Mácha</p>
+            <span class="book__genre">Poezie</span>
+          </li>
+          <li class="book book--detektivka">
+            <div class="book__stand"><div class="cover cover--bark"><b>Jméno růže</b><span class="cover__orn"></span><i>Umberto Eco</i></div></div>
+            <h3>Jméno růže</h3>
+            <p>Umberto Eco</p>
+            <span class="book__genre">Detektivka</span>
+          </li>
+          <li class="book book--roman">
+            <div class="book__stand"><div class="cover cover--plum"><b>Spalovač mrtvol</b><span class="cover__orn"></span><i>Ladislav Fuks</i></div></div>
+            <h3>Spalovač mrtvol</h3>
+            <p>Ladislav Fuks</p>
+            <span class="book__genre">Román</span>
+          </li>
+          <li class="book book--deti">
+            <div class="book__stand"><div class="cover cover--teal"><b>Mio, můj Mio</b><span class="cover__orn"></span><i>Astrid Lindgrenová</i></div></div>
+            <h3>Mio, můj Mio</h3>
+            <p>Astrid Lindgrenová</p>
+            <span class="book__genre">Pro děti</span>
+          </li>
+          <li class="book book--fantasy">
+            <div class="book__stand"><div class="cover cover--red"><b>Čaroděj Zeměmoří</b><span class="cover__orn"></span><i>Ursula K. Le Guinová</i></div></div>
+            <h3>Čaroděj Zeměmoří</h3>
+            <p>Ursula K. Le Guinová</p>
+            <span class="book__genre">Fantasy</span>
+          </li>
+          <li class="book book--fantasy">
+            <div class="book__stand"><div class="cover cover--honey"><b>Noční hlídka</b><span class="cover__orn"></span><i>Terry Pratchett</i></div></div>
+            <h3>Noční hlídka</h3>
+            <p>Terry Pratchett</p>
+            <span class="book__genre">Fantasy</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer dusk">
+    <div class="wrap">
+      <div class="footer__cols">
+        <div>
+          <h2>Bookmark</h2>
+          <p>Literární kavárna a čítárna v klidné uličce v centru Pardubic. Káva z malé pražírny, domácí koláče a přes tisíc knih, které si můžete přečíst u krbu.</p>
+        </div>
+        <div>
+          <h2>Adresa</h2>
+          <p>Sladkovského 14<br>530 02 Pardubice</p>
+        </div>
+        <div>
+          <h2>Otevřeno</h2>
+          <p>Po–Pá 8:00–21:00<br>So 9:00–22:00<br>Ne 10:00–19:00</p>
+        </div>
+        <div>
+          <h2>Kontakt</h2>
+          <p><a href="tel:+420466123456">+420 466 123 456</a><br><a href="mailto:info@bookmark.cz">info@bookmark.cz</a></p>
+        </div>
+      </div>
+      <p class="footer__bottom">© 2026 Bookmark · projekt z předmětu World Wide Web</p>
+    </div>
+  </footer>
+</body>
+</html>

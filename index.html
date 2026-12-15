@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <meta name="description" content="Bookmark – pohádková literární kavárna a čítárna v Pardubicích.">
+   <title>Hlavní stránka | Bookmark – literární kavárna a čítárna</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&amp;family=Amatic+SC:wght@700&amp;family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&amp;display=swap">
+   <link rel="stylesheet" href="css/styles.css">
+   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+    <header class="header">
+        <div class="wrap header__inner">
+            <a class="logo" href="index.html">
+                <img src="img/logo.svg" alt="" width="50" height="50">
+                <span><span class="logo__name">Bookmark</span><span class="logo__sub">kavárna &amp; čítárna</span></span>
+            </a>
+            <input class="nav-toggle" type="checkbox" id="nav-toggle">
+            <label class="nav-burger" for="nav-toggle"><span class="nav-burger__icon"></span><span class="visually-hidden">Otevřít menu</span></label>
+            <nav class="nav" aria-label="Hlavní navigace">
+            <ul class="nav__list">
+                <li><a class="nav__link nav__link--active" href="index.html" aria-current="page">Hlavní stránka</a></li>
+                <li><a class="nav__link" href="menu.html">Menu</a></li>
+                <li><a class="nav__link" href="katalog.html">Katalog</a></li>
+                <li><a class="nav__link" href="kniha-mesice.html">Kniha měsíce</a></li>
+                <li><a class="nav__link" href="rezervace.html">Rezervace</a></li>
+            </ul>  
+            </nav>
+        </div>
+        <div class="lanterns" aria-hidden="true">
+            <span class="lanterns__item"><img src="img/lantern.svg" alt="" width="60" height="60"></span>
+            <span class="lanterns__item"><img src="img/lantern.svg" alt="" width="60" height="60"></span>
+            <span class="lanterns__item"><img src="img/lantern.svg" alt="" width="60" height="60"></span>
+            <span class="lanterns__item"><img src="img/lantern.svg" alt="" width="60" height="60"></span>
+        </div>
+    </header>
+
+<main>
+    <section class="hero dusk">
+        <div class="wrap hero__grid">
+            <div class="hero__text">
+                <p class="kicker">Literární kavárna v Pardubicích</p>
+                <h1>Malé dveře,<br>velký příběh <em>uvnitř</em>.</h1>
+                <p class="hero__lead">Projděte po kamenné cestičce mezi lucernami a muchomůrkami. Za kulatými dveřmi hoří krb, voní kakao a na policích čeká přes tisíc knih.</p>
+                <div class="btns">
+                <a class="btn" href="rezervace.html">Rezervovat stůl</a>
+                <a class="btn btn--ghost" href="katalog.html">Prohlédnout katalog</a>
+                </div>
+            </div>
+            <div class="hero__art">
+                <img src="img/hero.svg" alt="Kavárna Bookmark: domek v kopci s kulatými dveřmi, uvnitř knihovna a krb, před nimi kamenná cestička s muchomůrkami a lucernami" width="720" height="660">
+                <p class="hero__note hand">dnes otevřeno do 21:00</p>
+            </div>
+        </div>
+    </section>
+    <div class="path-divider" aria-hidden="true"></div>
+
+    <section class="section">
+        <div class="wrap">
+            <div class="section__head section__head--center">
+                <p class="kicker">Dnes v čítárně</p>
+                <h2>Nahlédněte okénkem</h2>
+            </div>
+            <div class="portholes">
+                <div class="porthole"><span class="porthole__num">1 214</span><p>knih na policích, 37 z nich přibylo tento měsíc</p></div>
+                <div class="porthole"><span class="porthole__num">17:00</span><p>předčítání pro děti u krbu: Hobit, 4. kapitola</p></div>
+                <div class="porthole"><span class="porthole__num">10</span><p>volných stolů na večer, dva z nich u kulatého okna</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section dusk">
+        <div class="wrap feature">
+            <div class="nook"><div class="cover cover--moss cover--big"><b>Hobit aneb Cesta tam a zase zpátky</b><span class="cover__orn"></span><i>J. R. R. Tolkien</i></div></div>
+            <div>
+                <p class="kicker">Kniha měsíce</p>
+                <h2>Cesta, která začíná u kulatých dveří</h2>
+                <p>V prosinci čteme Hobita. Příběh o pohodlném domově pod kopcem, o dobrodružství, které zaklepe na dveře, a o tom, jak dobré je vrátit se zpátky ke krbu.</p>
+                <blockquote class="quote">„V jedné podzemní noře žil hobit.“</blockquote>
+                <a class="btn btn--ghost" href="kniha-mesice.html">Plán čtení a klub</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap home-split">
+        <div>
+          <div class="section__head">
+            <p class="kicker">Kalendář</p>
+            <h2>Co se chystá u krbu</h2>
+          </div>
+          <div class="events events--side">
+            <article class="event"><div class="event__date"><b>18</b>PRO</div><div><h3>Čtení při lucernách</h3><p>Pohádky nejen pro děti, 19:00, vstup volný</p></div></article>
+            <article class="event"><div class="event__date"><b>21</b>PRO</div><div><h3>Burza knih</h3><p>Přineste jednu knihu, odneste si jinou. Od 10:00</p></div></article>
+            <article class="event"><div class="event__date"><b>30</b>PRO</div><div><h3>Knižní klub: Hobit</h3><p>Salonek pod schody, 16 míst, nutná rezervace</p></div></article>
+          </div>
+        </div>
+        <div class="chalk">
+          <h2>Dnes doporučujeme</h2>
+          <ul class="chalk__list">
+            <li><span>Lesní kakao<small>s hřebíčkem a skořicí</small></span><span class="chalk__price">79 Kč</span></li>
+            <li><span>Šípkový čaj<small>s jablky ze sadu</small></span><span class="chalk__price">69 Kč</span></li>
+            <li><span>Jablečný štrúdl<small>s vanilkovou zmrzlinou</small></span><span class="chalk__price">85 Kč</span></li>
+            <li><span>Quiche se špenátem<small>a kozím sýrem, se salátkem</small></span><span class="chalk__price">145 Kč</span></li>
+          </ul>
+          <p class="hand chalk__more"><a href="menu.html">celé menu →</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer dusk">
+    <div class="wrap">
+      <div class="footer__cols">
+        <div>
+          <h2>Bookmark</h2>
+          <p>Literární kavárna a čítárna v klidné uličce v centru Pardubic. Káva z malé pražírny, domácí koláče a přes tisíc knih, které si můžete přečíst u krbu.</p>
+        </div>
+        <div>
+          <h2>Adresa</h2>
+          <p>Sladkovského 14<br>530 02 Pardubice</p>
+        </div>
+        <div>
+          <h2>Otevřeno</h2>
+          <p>Po–Pá 8:00–21:00<br>So 9:00–22:00<br>Ne 10:00–19:00</p>
+        </div>
+        <div>
+          <h2>Kontakt</h2>
+          <p><a href="tel:+420466123456">+420 466 123 456</a><br><a href="mailto:info@bookmark.cz">info@bookmark.cz</a></p>
+        </div>
+      </div>
+      <p class="footer__bottom">© 2026 Bookmark · projekt z předmětu World Wide Web</p>
+    </div>
+  </footer>
+</body>
+</html>

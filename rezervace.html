@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rezervace stolu nebo přihláška do knižního klubu v kavárně Bookmark.">
+  <title>Rezervace | Bookmark – literární kavárna a čítárna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&amp;family=Amatic+SC:wght@700&amp;family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="header">
+    <div class="wrap header__inner">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="" width="50" height="50">
+        <span><span class="logo__name">Bookmark</span><span class="logo__sub">kavárna &amp; čítárna</span></span>
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle">
+      <label class="nav-burger" for="nav-toggle"><span class="nav-burger__icon"></span><span class="visually-hidden">Otevřít menu</span></label>
+      <nav class="nav" aria-label="Hlavní navigace">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Hlavní stránka</a></li>
+          <li><a class="nav__link" href="menu.html">Menu</a></li>
+          <li><a class="nav__link" href="katalog.html">Katalog</a></li>
+          <li><a class="nav__link" href="kniha-mesice.html">Kniha měsíce</a></li>
+          <li><a class="nav__link nav__link--active" href="rezervace.html" aria-current="page">Rezervace</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="lanterns" aria-hidden="true">
+      <span class="lanterns__item"><img src="img/lantern.svg" alt="" width="60" height="60"></span>
+      <span class="lanterns__item"><img src="img/lantern.svg" alt="" width="60" height="60"></span>
+      <span class="lanterns__item"><img src="img/lantern.svg" alt="" width="60" height="60"></span>
+      <span class="lanterns__item"><img src="img/lantern.svg" alt="" width="60" height="60"></span>
+    </div>
+  </header>
+
+  <main>
+    <section class="dusk">
+      <div class="page-head page-head--plain">
+        <div class="wrap">
+          <h1 class="page-head__sign">Rezervace</h1>
+          <p>Stůl pod zářícími květy, nebo místo v knižním klubu. Vyplňte formulář a do druhého dne se vám ozveme.</p>
+        </div>
+      </div>
+      <div class="wrap section section--flush">
+        <div class="blooms" aria-hidden="true">
+          <img src="img/datura.svg" alt="" width="78" height="169">
+          <img src="img/datura.svg" alt="" width="78" height="169">
+          <img src="img/datura.svg" alt="" width="78" height="169">
+          <img src="img/datura.svg" alt="" width="78" height="169">
+          <img src="img/datura.svg" alt="" width="78" height="169">
+        </div>
+        <div class="booking">
+          <div class="booking__forms">
+          <form class="form-card form-card--klub" id="klub" action="#" method="post">
+            <nav class="form-tabs" aria-label="Co chcete rezervovat">
+              <a class="form-tabs__tab" href="#stul">Stůl v kavárně</a>
+              <a class="form-tabs__tab form-tabs__tab--active" href="#klub" aria-current="true">Místo v knižním klubu</a>
+            </nav>
+            <h2>Přihláška do knižního klubu</h2>
+            <p class="form-card__lead">Klub se schází v salonku pod schody a má jen <b>16 míst</b>. U každého setkání vidíte, kolik míst ještě zbývá. Když je plno, můžete se zapsat jako náhradník.</p>
+            <div class="form-grid">
+              <fieldset class="choice">
+                <legend>Vyberte setkání</legend>
+                <div class="meetings">
+                  <label class="meeting meeting--full">
+                    <input type="radio" name="setkani" value="k1" disabled>
+                    <span class="meeting__body"><b>čt 17. 12.</b><span>kapitoly 9–13: Útěk v sudech a Jezerní město</span><span class="seats seats--full"><span class="seats__bar"></span>obsazeno</span></span>
+                  </label>
+                  <label class="meeting">
+                    <input type="radio" name="setkani" value="k2" checked>
+                    <span class="meeting__body"><b>st 30. 12.</b><span>kapitoly 14–19: Drak Šmak a bitva pěti armád</span><span class="seats seats--high"><span class="seats__bar"></span>zbývají 3 místa z 16</span></span>
+                  </label>
+                  <label class="meeting">
+                    <input type="radio" name="setkani" value="k3">
+                    <span class="meeting__body"><b>čt 7. 1.</b><span>nová kniha měsíce, první setkání</span><span class="seats seats--mid"><span class="seats__bar"></span>zbývá 11 míst z 16</span></span>
+                  </label>
+                  <label class="meeting">
+                    <input type="radio" name="setkani" value="k4">
+                    <span class="meeting__body"><b>čt 14. 1.</b><span>nová kniha měsíce, druhé setkání</span><span class="seats seats--low"><span class="seats__bar"></span>zbývá 16 míst z 16</span></span>
+                  </label>
+                </div>
+              </fieldset>
+              <div class="form-grid form-grid--2">
+                <div class="field"><label for="k-jmeno">Jméno a příjmení</label><input id="k-jmeno" name="jmeno" type="text" autocomplete="name" required></div>
+                <div class="field"><label for="k-email">E-mail</label><input id="k-email" name="email" type="email" autocomplete="email" required></div>
+                <div class="field">
+                  <label for="k-mista">Počet míst</label>
+                  <select id="k-mista" name="mista">
+                    <option>1 místo</option>
+                    <option>2 místa</option>
+                  </select>
+                  <small>Nejvýš 2 místa na jednu přihlášku.</small>
+                </div>
+                <div class="field">
+                  <label for="k-kniha">Výtisk knihy</label>
+                  <select id="k-kniha" name="kniha">
+                    <option>Mám vlastní</option>
+                    <option>Chci si půjčit z čítárny (volné 2 ze 4)</option>
+                  </select>
+                </div>
+              </div>
+              <label class="check"><input type="checkbox" name="nahradnik"> Pokud bude plno, zapište mě jako náhradníka.</label>
+              <label class="check"><input type="checkbox" name="souhlas" required> Souhlasím se zpracováním údajů pro účely přihlášky.</label>
+              <div><button class="btn" type="submit">Přihlásit se do klubu</button></div>
+            </div>
+          </form>
+          <form class="form-card form-card--stul" id="stul" action="#" method="post">
+            <nav class="form-tabs" aria-label="Co chcete rezervovat">
+              <a class="form-tabs__tab form-tabs__tab--active" href="#stul" aria-current="true">Stůl v kavárně</a>
+              <a class="form-tabs__tab" href="#klub">Místo v knižním klubu</a>
+            </nav>
+            <h2>Rezervace stolu</h2>
+            <div class="form-grid">
+              <div class="form-grid form-grid--2">
+                <div class="field"><label for="jmeno">Jméno a příjmení</label><input id="jmeno" name="jmeno" type="text" autocomplete="name" required></div>
+                <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+                <div class="field"><label for="datum">Datum</label><input id="datum" name="datum" type="date" required></div>
+                <div class="field"><label for="cas">Čas</label><input id="cas" name="cas" type="time" min="08:00" max="21:00" value="17:00"></div>
+                <div class="field"><label for="osoby">Počet osob</label><input id="osoby" name="osoby" type="number" min="1" max="12" value="2"></div>
+                <div class="field">
+                  <label for="misto">Kde chcete sedět?</label>
+                  <select id="misto" name="misto">
+                    <option>U krbu</option>
+                    <option>U kulatého okna</option>
+                    <option>Pod lucernami na terase</option>
+                    <option>Je mi to jedno</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field"><label for="pozn">Poznámka</label><textarea id="pozn" name="pozn" placeholder="Slavíme narozeniny, přijdeme s kočárkem…"></textarea><small>Nepovinné</small></div>
+              <label class="check"><input type="checkbox" name="souhlas" required> Souhlasím se zpracováním údajů pro účely rezervace.</label>
+              <div><button class="btn" type="submit">Odeslat rezervaci</button></div>
+            </div>
+          </form>
+          </div>
+          <aside>
+            <div class="info-card">
+              <h2 class="info-card__title">Jak to u nás chodí</h2>
+              <ul>
+                <li>Stůl držíme 15 minut po domluveném čase.</li>
+                <li>Skupiny nad 8 osob prosíme volat.</li>
+                <li>Knižní klub má 16 míst a schází se v 18:00. Volná místa vidíte přímo ve formuláři.</li>
+                <li>Pejsci jsou u nás vítáni.</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <p class="hand glow-note">Raději zavoláte?</p>
+              <p class="info-card__last"><a href="tel:+420466123456">+420 466 123 456</a><br>každý den od 9:00</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer dusk">
+    <div class="wrap">
+      <div class="footer__cols">
+        <div>
+          <h2>Bookmark</h2>
+          <p>Literární kavárna a čítárna v klidné uličce v centru Pardubic. Káva z malé pražírny, domácí koláče a přes tisíc knih, které si můžete přečíst u krbu.</p>
+        </div>
+        <div>
+          <h2>Adresa</h2>
+          <p>Sladkovského 14<br>530 02 Pardubice</p>
+        </div>
+        <div>
+          <h2>Otevřeno</h2>
+          <p>Po–Pá 8:00–21:00<br>So 9:00–22:00<br>Ne 10:00–19:00</p>
+        </div>
+        <div>
+          <h2>Kontakt</h2>
+          <p><a href="tel:+420466123456">+420 466 123 456</a><br><a href="mailto:info@bookmark.cz">info@bookmark.cz</a></p>
+        </div>
+      </div>
+      <p class="footer__bottom">© 2026 Bookmark · projekt z předmětu World Wide Web</p>
+    </div>
+  </footer>
+</body>
+</html>
